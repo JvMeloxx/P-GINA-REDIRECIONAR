@@ -20,11 +20,16 @@ Esta é uma página de redirecionamento profissional e otimizada que direciona v
 - Design responsivo para todos os dispositivos
 - Sistema de backup para garantir redirecionamento
 
-### 📈 Rastreamento Facebook Pixel
-- `PageView` - Rastreamento de visualizações
-- `ViewContent` - Visualização de conteúdo
-- `Lead` - Conversões de acesso ao grupo
-- `Subscribe` - Inscrições no grupo VIP
+### 📈 Rastreamento Facebook Pixel + Vercel Analytics
+- **Facebook Pixel:**
+  - `PageView` - Rastreamento de visualizações
+  - `ViewContent` - Visualização de conteúdo
+  - `Lead` - Conversões de acesso ao grupo
+  - `Subscribe` - Inscrições no grupo VIP
+- **Vercel Analytics:**
+  - Contagem de visitantes e page views
+  - Eventos customizados de redirecionamento
+  - Analytics em tempo real
 
 ## 🛠️ Configuração
 

@@ -5,6 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Redirecionando para o Grupo VIP...</title>
     
+    <!-- Vercel Analytics -->
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="https://cdn.vercel-insights.com/v1/script.debug.js"></script>
+    
     <!-- Facebook Pixel Code -->
     <script>
     !function(f,b,e,v,n,t,s)
@@ -151,6 +157,14 @@
                 
                 fbq('track', 'Subscribe', {
                     content_name: 'Grupo VIP Shopee'
+                });
+            }
+            
+            // Disparar evento no Vercel Analytics
+            if (typeof window.va !== 'undefined') {
+                window.va('track', 'WhatsApp Group Redirect', {
+                    group: 'VIP Shopee',
+                    action: 'redirect'
                 });
             }
             
