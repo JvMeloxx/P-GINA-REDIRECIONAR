@@ -3,13 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Redirecionando para o Grupo VIP...</title>
-    
-    <!-- Vercel Analytics -->
-    <script>
-        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-    </script>
-    <script defer src="https://cdn.vercel-insights.com/v1/script.debug.js"></script>
+    <title>🎯 ACESSO LIBERADO - Grupo VIP Shopee</title>
     
     <!-- Facebook Pixel Code -->
     <script>
@@ -21,21 +15,19 @@
     t.src=v;s=b.getElementsByTagName(e)[0];
     s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
-    
+
     fbq('init', '804100755347477'); // Pixel ID do Facebook
     fbq('track', 'PageView');
-    fbq('track', 'ViewContent', {
-        content_name: 'Página de Redirecionamento',
-        content_category: 'Group Access'
-    });
+    fbq('track', 'ViewContent');
     </script>
-    
-    <noscript>
-        <img height="1" width="1" style="display:none" 
-             src="https://www.facebook.com/tr?id=804100755347477&ev=PageView&noscript=1" />
-    </noscript>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=804100755347477&ev=PageView&noscript=1"
+    /></noscript>
     <!-- End Facebook Pixel Code -->
-    
+
+    <!-- Vercel Analytics -->
+    <script defer src="https://va.vercel-scripts.com/v1/script.debug.js"></script>
+
     <style>
         * {
             margin: 0;
@@ -44,157 +36,520 @@
         }
 
         body {
-            font-family: 'Arial', sans-serif;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             min-height: 100vh;
             display: flex;
-            justify-content: center;
             align-items: center;
+            justify-content: center;
             padding: 20px;
+            overflow-x: hidden;
         }
 
-        .redirect-container {
+        .container {
             background: white;
-            border-radius: 15px;
-            padding: 40px;
-            text-align: center;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
-            max-width: 400px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            max-width: 500px;
             width: 100%;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            animation: slideUp 0.8s ease-out;
         }
 
-        .loading-icon {
-            width: 60px;
-            height: 60px;
-            border: 4px solid #f3f3f3;
-            border-top: 4px solid #FF6B35;
-            border-radius: 50%;
-            animation: spin 1s linear infinite;
-            margin: 0 auto 20px;
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
 
-        @keyframes spin {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
-        }
-
-        h1 {
-            color: #FF6B35;
-            font-size: 24px;
-            margin-bottom: 15px;
-            font-weight: bold;
-        }
-
-        p {
-            color: #555;
-            font-size: 16px;
-            margin-bottom: 20px;
-            line-height: 1.4;
-        }
-
-        .manual-button {
-            background: linear-gradient(45deg, #FF6B35, #f39c12);
+        .header {
+            background: linear-gradient(135deg, #25D366, #128C7E);
             color: white;
-            border: none;
-            padding: 15px 30px;
-            border-radius: 50px;
-            font-size: 16px;
-            font-weight: bold;
-            cursor: pointer;
-            text-decoration: none;
-            display: inline-block;
-            margin-top: 10px;
-            transition: transform 0.3s, box-shadow 0.3s;
+            padding: 30px 20px;
+            position: relative;
         }
 
-        .manual-button:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 10px 25px rgba(255, 107, 53, 0.3);
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="2" fill="rgba(255,255,255,0.1)"/><circle cx="80" cy="40" r="1.5" fill="rgba(255,255,255,0.1)"/><circle cx="40" cy="80" r="1" fill="rgba(255,255,255,0.1)"/></svg>');
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .success-icon {
+            font-size: 60px;
+            margin-bottom: 15px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+
+        .main-title {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 16px;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+
+        .urgency-timer {
+            background: #ff4757;
+            color: white;
+            padding: 15px;
+            margin: 20px;
+            border-radius: 10px;
+            font-weight: bold;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        .timer-text {
+            font-size: 14px;
+            margin-bottom: 10px;
         }
 
         .countdown {
-            font-size: 14px;
-            color: #e74c3c;
+            font-size: 24px;
             font-weight: bold;
+            color: #fff;
+        }
+
+        .social-proof {
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #25D366;
+        }
+
+        .people-count {
+            font-size: 18px;
+            font-weight: bold;
+            color: #25D366;
+            margin-bottom: 10px;
+        }
+
+        .last-entry {
+            font-size: 14px;
+            color: #666;
+            font-style: italic;
+        }
+
+        .benefits {
+            padding: 20px;
+            text-align: left;
+        }
+
+        .benefits h3 {
+            color: #333;
+            margin-bottom: 15px;
+            text-align: center;
+            font-size: 20px;
+        }
+
+        .benefit-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+
+        .benefit-item:hover {
+            transform: translateX(5px);
+        }
+
+        .benefit-icon {
+            color: #25D366;
+            font-size: 20px;
+            margin-right: 12px;
+            min-width: 25px;
+        }
+
+        .benefit-text {
+            color: #333;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+
+        .cta-section {
+            padding: 30px 20px;
+            background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+        }
+
+        .cta-button {
+            background: linear-gradient(135deg, #25D366, #128C7E);
+            color: white;
+            border: none;
+            padding: 18px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            width: 100%;
+            margin-bottom: 15px;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { box-shadow: 0 0 20px rgba(37, 211, 102, 0.5); }
+            to { box-shadow: 0 0 30px rgba(37, 211, 102, 0.8); }
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        .cta-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.5s;
+        }
+
+        .cta-button:hover::before {
+            left: 100%;
+        }
+
+        .whatsapp-icon {
+            font-size: 24px;
+            margin-right: 10px;
+            animation: shake 1s ease-in-out infinite;
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(-5deg); }
+            75% { transform: rotate(5deg); }
+        }
+
+        .warning-text {
+            color: white;
+            font-size: 12px;
+            opacity: 0.9;
+            margin-top: 10px;
+        }
+
+        .loading-bar {
+            width: 100%;
+            height: 4px;
+            background: rgba(255,255,255,0.3);
+            border-radius: 2px;
+            overflow: hidden;
             margin-top: 15px;
+        }
+
+        .loading-progress {
+            height: 100%;
+            background: #25D366;
+            width: 0%;
+            transition: width 0.1s ease;
+            border-radius: 2px;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                margin: 10px;
+                border-radius: 15px;
+            }
+            
+            .main-title {
+                font-size: 24px;
+            }
+            
+            .cta-button {
+                font-size: 16px;
+                padding: 16px 25px;
+            }
+        }
+
+        .floating-elements {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .floating-element {
+            position: absolute;
+            color: rgba(255,255,255,0.1);
+            font-size: 20px;
+            animation: floatUp 8s linear infinite;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
         }
     </style>
 </head>
 <body>
-    <div class="redirect-container">
-        <div class="loading-icon"></div>
-        
-        <h1>🚀 Redirecionando...</h1>
-        <p>Você está sendo direcionado para o <strong>Grupo VIP Shopee</strong>!</p>
-        <p>Aguarde alguns segundos...</p>
-        
-        <div class="countdown" id="countdown">
-            Redirecionando em <span id="timer">2</span> segundos
+    <div class="floating-elements">
+        <div class="floating-element" style="left: 10%; animation-delay: 0s;">💰</div>
+        <div class="floating-element" style="left: 20%; animation-delay: 2s;">🛍️</div>
+        <div class="floating-element" style="left: 30%; animation-delay: 4s;">⚡</div>
+        <div class="floating-element" style="left: 40%; animation-delay: 1s;">🎯</div>
+        <div class="floating-element" style="left: 50%; animation-delay: 3s;">💎</div>
+        <div class="floating-element" style="left: 60%; animation-delay: 5s;">🔥</div>
+        <div class="floating-element" style="left: 70%; animation-delay: 2.5s;">⭐</div>
+        <div class="floating-element" style="left: 80%; animation-delay: 4.5s;">🚀</div>
+        <div class="floating-element" style="left: 90%; animation-delay: 1.5s;">💸</div>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <div class="success-icon">🎉</div>
+            <h1 class="main-title">PARABÉNS! SEU ACESSO FOI LIBERADO</h1>
+            <p class="subtitle">Você está a um clique do Grupo VIP Shopee</p>
         </div>
-        
-        <a href="#" class="manual-button" id="manualRedirect" onclick="redirectToGroup()">
-            📱 Clique aqui se não foi redirecionado
-        </a>
+
+        <div class="urgency-timer">
+            <div class="timer-text">⏰ SUA VAGA EXPIRA EM:</div>
+            <div class="countdown" id="countdown">15:00</div>
+            <div style="font-size: 12px; margin-top: 5px;">Não perca esta oportunidade única!</div>
+        </div>
+
+        <div class="social-proof">
+            <div class="people-count">👥 +3.247 pessoas já estão economizando</div>
+            <div class="last-entry" id="lastEntry">Última entrada há 2 minutos</div>
+        </div>
+
+        <div class="benefits">
+            <h3>🎁 O QUE VOCÊ VAI RECEBER:</h3>
+            
+            <div class="benefit-item">
+                <div class="benefit-icon">💰</div>
+                <div class="benefit-text"><strong>Cupons exclusivos até 90% OFF</strong> - Produtos com desconto real</div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-icon">⚡</div>
+                <div class="benefit-text"><strong>Ofertas relâmpago em primeira mão</strong> - Seja o primeiro a saber</div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-icon">🛡️</div>
+                <div class="benefit-text"><strong>Proteção contra golpes</strong> - Não caia em promoções falsas</div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-icon">🎯</div>
+                <div class="benefit-text"><strong>Produtos testados e aprovados</strong> - Qualidade garantida</div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-icon">📱</div>
+                <div class="benefit-text"><strong>Suporte VIP 24/7</strong> - Tire suas dúvidas a qualquer hora</div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-icon">🚀</div>
+                <div class="benefit-text"><strong>Acesso vitalício</strong> - Uma vez dentro, sempre dentro</div>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <button class="cta-button" id="redirectBtn">
+                <span class="whatsapp-icon">📱</span>
+                AGUARDE PARA ENTRAR NO GRUPO VIP AGORA
+            </button>
+            <div class="loading-bar">
+                <div class="loading-progress" id="loadingProgress"></div>
+            </div>
+            <div class="warning-text">
+                ⚠️ Esta oferta é limitada e pode expirar a qualquer momento
+            </div>
+        </div>
     </div>
 
     <script>
         // Configurações
-        const WHATSAPP_GROUP_LINK = "https://chat.whatsapp.com/ComDoavbdFl9MIvdPaK9OC"; // Link do Grupo VIP Shopee
-        const REDIRECT_DELAY = 2; // segundos
+        const REDIRECT_DELAY = 0.5; // segundos - REDIRECIONAMENTO ULTRA RÁPIDO
+        const URGENCY_TIMER = 15 * 60; // 15 minutos em segundos
+        const WHATSAPP_URL = 'https://chat.whatsapp.com/ComDoavbdFl9MIvdPaK9OC'; // Link do Grupo VIP Shopee
+
+        // Elementos DOM
+        const countdownEl = document.getElementById('countdown');
+        const lastEntryEl = document.getElementById('lastEntry');
+        const redirectBtn = document.getElementById('redirectBtn');
+        const loadingProgress = document.getElementById('loadingProgress');
+
+        // Timer de urgência (15 minutos)
+        let urgencyTime = URGENCY_TIMER;
         
-        let timeLeft = REDIRECT_DELAY;
-        const timerElement = document.getElementById('timer');
-        const countdownElement = document.getElementById('countdown');
-        
-        // Função para redirecionar
-        function redirectToGroup() {
-            // Disparar evento de conversão no Facebook Pixel
-            if (typeof fbq !== 'undefined') {
-                fbq('track', 'Lead', {
-                    content_name: 'Acesso ao Grupo VIP',
-                    content_category: 'Group Join'
-                });
-                
-                fbq('track', 'Subscribe', {
-                    content_name: 'Grupo VIP Shopee'
-                });
-            }
+        function updateUrgencyTimer() {
+            const minutes = Math.floor(urgencyTime / 60);
+            const seconds = urgencyTime % 60;
+            countdownEl.textContent = `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
             
-            // Disparar evento no Vercel Analytics
-            if (typeof window.va !== 'undefined') {
-                window.va('track', 'WhatsApp Group Redirect', {
-                    group: 'VIP Shopee',
-                    action: 'redirect'
-                });
+            if (urgencyTime <= 0) {
+                countdownEl.textContent = "TEMPO ESGOTADO!";
+                countdownEl.style.color = "#ff4757";
+            } else {
+                urgencyTime--;
             }
-            
-            // Redirecionar para o grupo
-            window.location.href = WHATSAPP_GROUP_LINK;
         }
-        
-        // Atualizar o botão manual com o link
-        document.getElementById('manualRedirect').href = WHATSAPP_GROUP_LINK;
-        
-        // Contador regressivo
-        const countdownInterval = setInterval(() => {
-            timeLeft--;
-            timerElement.textContent = timeLeft;
+
+        // Atualizar timer de urgência a cada segundo
+        setInterval(updateUrgencyTimer, 1000);
+
+        // Simular última entrada dinâmica
+        function updateLastEntry() {
+            const minutes = Math.floor(Math.random() * 10) + 1;
+            lastEntryEl.textContent = `Última entrada há ${minutes} minutos`;
+        }
+
+        // Atualizar última entrada a cada 30 segundos
+        setInterval(updateLastEntry, 30000);
+
+        // Contador de redirecionamento
+        let redirectTime = REDIRECT_DELAY;
+        let progressInterval;
+
+        function startRedirectCountdown() {
+            redirectBtn.disabled = true;
             
-            if (timeLeft <= 0) {
-                clearInterval(countdownInterval);
-                countdownElement.innerHTML = '<span style="color: #4CAF50;">✓ Redirecionando agora...</span>';
+            const countdownInterval = setInterval(() => {
+                redirectBtn.innerHTML = `
+                    <span class="whatsapp-icon">📱</span>
+                    REDIRECIONANDO EM ${redirectTime}s...
+                `;
                 
-                // Aguardar apenas 500ms antes de redirecionar
-                setTimeout(redirectToGroup, 500);
+                if (redirectTime <= 0) {
+                    clearInterval(countdownInterval);
+                    performRedirect();
+                }
+                redirectTime--;
+            }, 1000);
+
+            // Barra de progresso
+            let progress = 0;
+            const progressStep = 100 / (REDIRECT_DELAY * 10);
+            
+            progressInterval = setInterval(() => {
+                progress += progressStep;
+                loadingProgress.style.width = Math.min(progress, 100) + '%';
+                
+                if (progress >= 100) {
+                    clearInterval(progressInterval);
+                }
+            }, 100);
+        }
+
+        function performRedirect() {
+            // Facebook Pixel - Evento de conversão
+            if (typeof fbq !== 'undefined') {
+                fbq('track', 'Lead');
+                fbq('track', 'Subscribe');
             }
-        }, 1000);
-        
-        // Redirecionar automaticamente quando a página carregar (backup)
-         setTimeout(() => {
-             if (timeLeft > 0) {
-                 redirectToGroup();
-             }
-         }, REDIRECT_DELAY * 1000 + 500);
+
+            // Vercel Analytics - Evento customizado (corrigido)
+            if (typeof va !== 'undefined' && va.track) {
+                try {
+                    va.track('WhatsApp Group Redirect', {
+                        group: 'VIP Shopee',
+                        action: 'redirect'
+                    });
+                } catch (e) {
+                    console.log('Vercel Analytics não disponível em localhost');
+                }
+            }
+
+            // Redirecionamento INSTANTÂNEO
+            redirectBtn.innerHTML = `
+                <span class="whatsapp-icon">📱</span>
+                ABRINDO WHATSAPP...
+            `;
+            
+            // Redirecionamento imediato sem delay
+            window.location.href = WHATSAPP_URL;
+        }
+
+        // Iniciar countdown automaticamente
+        setTimeout(startRedirectCountdown, 1000);
+
+        // Permitir clique manual no botão
+        redirectBtn.addEventListener('click', () => {
+            if (!redirectBtn.disabled) {
+                clearInterval(progressInterval);
+                performRedirect();
+            }
+        });
+
+        // Efeitos visuais adicionais
+        document.addEventListener('DOMContentLoaded', () => {
+            // Animar elementos de benefício
+            const benefitItems = document.querySelectorAll('.benefit-item');
+            benefitItems.forEach((item, index) => {
+                setTimeout(() => {
+                    item.style.opacity = '0';
+                    item.style.transform = 'translateX(-20px)';
+                    item.style.transition = 'all 0.5s ease';
+                    
+                    setTimeout(() => {
+                        item.style.opacity = '1';
+                        item.style.transform = 'translateX(0)';
+                    }, 100);
+                }, index * 200);
+            });
+        });
     </script>
 </body>
 </html>
